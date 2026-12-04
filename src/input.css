@@ -1,1 +1,17 @@
 @import "tailwindcss";
+@font-face {
+  font-family: "Nunito";
+  src: url(/assets/font/Nunito-Medium.ttf);
+}
+@font-face {
+  font-family: "Dunkin";
+  src: url(/assets/font/Dunkin.otf);
+}
+
+body {
+  font-family: "Nunito";
+}
+
+.dunkin {
+  font-family: "Dunkin";
+}

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="stylesheet" href="/src/input.css" />
+    <title>Anatomatch</title>
+  </head>
+  <body class="bg-white text-gray-800">
+    <!-- NAVBAR -->
+    <header
+      class="bg-blue-100/60 backdrop-blur-sm sticky top-0 z-50 px-8 py-4 flex justify-between items-center border-b border-blue-200"
+    >
+      <div class="text-2xl font-black text-indigo-900 tracking-wide dunkin">
+        Anatomatch
+      </div>
+      <nav
+        class="flex items-center space-x-6 text-sm font-medium text-gray-700"
+      >
+        <a href="/index.html" class="hover:text-indigo-600 transition"
+          >Beranda</a
+        >
+        <a href="/about-us.html" class="hover:text-indigo-600 transition"
+          >Tentang Kami</a
+        >
+      </nav>
+    </header>
+
+    <main class="w-full bg-white py-10" style="background-color: #ffffff">
+      <div class="mx-auto px-6" style="max-width: 760px">
+        <!-- Judul Halaman -->
+        <h1
+          class="text-xl md:text-2xl font-bold text-center text-indigo-900 mb-8"
+        >
+          Sistem Pencernaan
+        </h1>
+
+        <!-- SECTION 1: VIDEO PLAYER MATERI -->
+        <div class="mb-10" style="margin-bottom: 30px; margin-top: 30px">
+          <div
+            class="w-full rounded-2xl overflow-hidden shadow-md bg-blue-100 relative"
+            style="border-radius: 20px; aspect-ratio: 16 / 9"
+          >
+            <video class="w-full h-full object-cover block" controls poster="">
+              <source
+                src="/assets/videos/materi_pencernaan.mp4"
+                type="video/mp4"
+              />
+              Browser kamu tidak mendukung video player.
+            </video>
+          </div>
+
+          <!-- Durasi Video -->
+          <div
+            class="flex items-center gap-1.5 text-xs text-gray-600 mt-2 font-medium"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              margin-top: 12px;
+            "
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              style="width: 16px; height: 16px; min-width: 16px"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="#4B5563"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+            <span style="font-size: 12px; color: #4b5563">5 menit</span>
+          </div>
+        </div>
+
+        <!-- SECTION 2: DESKRIPSI MATERI -->
+        <div class="mb-10 space-y-3" style="margin-bottom: 30px">
+          <h2 class="text-base md:text-lg font-bold text-indigo-900">
+            Mengenal Sistem Pencernaan Manusia
+          </h2>
+          <p
+            class="text-sm md:text-sm text-gray-700 leading-relaxed text-justify"
+          >
+            Sistem pencernaan manusia merupakan rute perjalanan makanan yang
+            dimulai dari mulut untuk dicerna secara mekanis dan kimiawi hingga
+            membentuk bolus, lalu didorong oleh gerakan peristaltik di
+            kerongkongan menuju lambung untuk diaduk serta dicampur asam dan
+            enzim pencernaan. Makanan kemudian masuk ke usus halus yang terdiri
+            dari duodenum tempat pencernaan kimiawi lanjutan dengan bantuan
+            enzim pankreas dan cairan empedu, jejunum tempat pemecahan nutrisi
+            akhir, serta ileum yang dilapisi vili untuk menyerap nutrisi ke
+            dalam pembuluh darah. Sisa makanan yang tidak terserap diteruskan ke
+            usus besar melalui kolon naik, kolon transversal, dan kolon turun
+            untuk diserap kadar air dan garam mineralnya, hingga akhirnya
+            terbentuk feses yang ditampung sementara di rektum sebelum
+            dikeluarkan melalui anus.
+          </p>
+        </div>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 my-10" />
+
+        <!-- SECTION 3: KEY TAKEAWAYS -->
+        <div class="mb-14" style="margin-top: 30px">
+          <h2
+            class="text-base md:text-lg font-bold text-center text-indigo-900 mb-8"
+            style="margin-bottom: 30px"
+          >
+            Key Takeaways
+          </h2>
+
+          <!-- Grid 2 Kolom -->
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+              gap: 18px;
+            "
+          >
+            <!-- Kartu 1 -->
+            <div
+              style="
+                position: relative;
+                background: #fef9e7;
+                border-radius: 16px;
+                padding: 18px 20px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <h3
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #111827;
+                  margin-bottom: 6px;
+                  position: relative;
+                  z-index: 10;
+                "
+              >
+                1) Tahapan Pencernaan
+              </h3>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #4b5563;
+                  line-height: 1.6;
+                  margin: 0;
+                "
+              >
+                Makanan dihancurkan secara mekanis oleh gigi dan dicerna secara
+                kimiawi oleh enzim ptialin (amilase) hingga membentuk bolus.
+              </p>
+            </div>
+
+            <!-- Kartu 2 -->
+            <div
+              style="
+                position: relative;
+                background: #fef9e7;
+                border-radius: 16px;
+                padding: 18px 20px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <h3
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #111827;
+                  margin-bottom: 6px;
+                  position: relative;
+                  z-index: 10;
+                "
+              >
+                2) Peristaltik Esofagus
+              </h3>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #4b5563;
+                  line-height: 1.6;
+                  margin: 0;
+                "
+              >
+                Kerongkongan melakukan gerakan meremas dan mendorong
+                (peristaltik) untuk membawa bolus masuk ke lambung.
+              </p>
+            </div>
+
+            <!-- Kartu 3 -->
+            <div
+              style="
+                position: relative;
+                background: #fef9e7;
+                border-radius: 16px;
+                padding: 18px 20px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <h3
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #111827;
+                  margin-bottom: 6px;
+                  position: relative;
+                  z-index: 10;
+                "
+              >
+                3) Pencernaan Lambung
+              </h3>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #4b5563;
+                  line-height: 1.6;
+                  margin: 0;
+                "
+              >
+                Otot lambung mengaduk makanan dan mencampurnya dengan asam
+                lambung (HCl) serta enzim pencernaan untuk merubah bolus menjadi
+                kimus.
+              </p>
+            </div>
+
+            <!-- Kartu 4 -->
+            <div
+              style="
+                position: relative;
+                background: #fef9e7;
+                border-radius: 16px;
+                padding: 18px 20px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <h3
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #111827;
+                  margin-bottom: 6px;
+                  position: relative;
+                  z-index: 10;
+                "
+              >
+                4) Peran Kelenjar di Duodenum
+              </h3>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #4b5563;
+                  line-height: 1.6;
+                  margin: 0;
+                "
+              >
+                Usus dua belas jari menerima enzim dari pankreas (tripsin,
+                amilase, lipase) dan cairan empedu dari hati untuk memecah
+                karbohidrat, protein, serta lemak.
+              </p>
+            </div>
+
+            <!-- Kartu 5 -->
+            <div
+              style="
+                position: relative;
+                background: #fef9e7;
+                border-radius: 16px;
+                padding: 18px 20px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <h3
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #111827;
+                  margin-bottom: 6px;
+                  position: relative;
+                  z-index: 10;
+                "
+              >
+                5) Penyerapan Nutrisi
+              </h3>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #4b5563;
+                  line-height: 1.6;
+                  margin: 0;
+                "
+              >
+                Jejunum dan ileum menyerap nutrisi makanan ke dalam darah dengan
+                bantuan lipatan jonjot usus (vili) yang memperluas area
+                penyerapan.
+              </p>
+            </div>
+
+            <!-- Kartu 6 -->
+            <div
+              style="
+                position: relative;
+                background: #fef9e7;
+                border-radius: 16px;
+                padding: 18px 20px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <h3
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: #111827;
+                  margin-bottom: 6px;
+                  position: relative;
+                  z-index: 10;
+                "
+              >
+                6) Eliminasi Feses
+              </h3>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #4b5563;
+                  line-height: 1.6;
+                  margin: 0;
+                "
+              >
+                Rektum berfungsi menampung feses sementara sebelum dikeluarkan
+                dari tubuh melalui anus.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: VIDEO MASKOT -->
+        <div
+          class="flex justify-center"
+          style="display: flex; justify-content: center; margin-bottom: 5px"
+        >
+          <video
+            style="width: 200px; height: auto; object-fit: contain"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source src="/assets/videos/tommy_thumbs_up.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <!-- SECTION 5: BANNER KERJA BAGUS! -->
+        <div
+          class="w-full text-center p-6 md:p-8 rounded-2xl shadow-sm"
+          style="
+            background-color: #e0ecfd;
+            border-radius: 20px;
+            padding-top: 50px;
+            padding-bottom: 50px;
+          "
+        >
+          <h3
+            class="text-base md:text-lg font-bold text-gray-900 mb-2"
+            style="margin-bottom: 5px"
+          >
+            Kerja Bagus!
+          </h3>
+          <p class="text-xs text-gray-600 mb-5" style="margin-bottom: 12px">
+            Kamu telah menyelesaikan materi sistem pencernaan dengan baik.
+          </p>
+          <a
+            href="/course.html"
+            class="inline-block bg-indigo-800 text-white text-xs font-medium px-8 py-2.5 rounded-lg hover:bg-indigo-900 transition shadow-sm"
+            style="padding-top: 3px; padding-bottom: 3px"
+          >
+            Lanjut ke Materi Berikutnya
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer
+      class="bg-blue-100/70 border-t border-blue-200 mt-16 py-10 px-8 text-xs text-gray-700"
+    >
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-end gap-6"
+      >
+        <div class="space-y-2 font-medium">
+          <p><a href="#" class="hover:underline">Tentang Kami</a></p>
+          <p><a href="#" class="hover:underline">Kebijakan Privasi</a></p>
+          <p><a href="#" class="hover:underline">Ketentuan Pengguna</a></p>
+          <p><a href="#" class="hover:underline">Cookie Preferences</a></p>
+        </div>
+      </div>
+
+      <div class="text-center text-gray-400 text-[10px] mt-8">
+        © 2026 Anatomatch. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
