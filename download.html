@@ -1,41 +1,50 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./src/output.css" />
     <link rel="stylesheet" href="/src/input.css" />
-    <title>Anatomatch</title>
+    <title>Unduh Aplikasi - Anatomatch</title>
   </head>
-  <body class="bg-white text-gray-800">
+  <body
+    class="bg-white text-gray-800 overflow-x-hidden flex flex-col min-h-screen"
+  >
     <!-- NAVBAR -->
     <header
-      class="bg-blue-100/60 backdrop-blur-sm sticky top-0 z-50 px-8 py-4 flex justify-between items-center border-b border-blue-200"
+      class="bg-blue-100/80 backdrop-blur-md sticky top-0 z-50 px-4 sm:px-8 py-3.5 sm:py-4 flex justify-between items-center border-b border-blue-200"
+      style="position: sticky; top: 0; z-index: 999; background-color: #e0f2fe"
     >
-      <div class="text-2xl font-black text-indigo-900 tracking-wide dunkin">
-        Anatomatch
-      </div>
-      <nav
-        class="flex items-center space-x-6 text-sm font-medium text-gray-700"
+      <a
+        href="/index.html"
+        class="text-xl sm:text-2xl font-black text-indigo-900 tracking-wide dunkin shrink-0"
       >
-        <a href="/index.html" class="hover:text-indigo-600 transition"
+        Anatomatch
+      </a>
+      <nav
+        class="flex items-center space-x-3 sm:space-x-6 text-xs sm:text-sm font-medium text-gray-700"
+      >
+        <a
+          href="/index.html"
+          class="hover:text-indigo-600 transition whitespace-nowrap"
           >Beranda</a
         >
-        <a href="/about-us.html" class="hover:text-indigo-600 transition"
+        <a
+          href="/about-us.html"
+          class="hover:text-indigo-600 transition whitespace-nowrap"
           >Tentang Kami</a
         >
         <a
           href="/course.html"
-          class="bg-indigo-800 text-white px-5 py-1.5 rounded-full hover:bg-indigo-900 transition"
+          class="bg-indigo-800 text-white px-4 sm:px-5 py-1.5 rounded-full hover:bg-indigo-900 transition whitespace-nowrap"
           >Mulai</a
         >
       </nav>
     </header>
 
-    <main class="w-full space-y-12 my-8">
+    <main class="w-full flex-1 flex items-center px-4 sm:px-6 my-8">
       <section
-        class="max-w-6xl mx-auto bg-gradient-to-r from-yellow-50 via-blue-50 to-indigo-100 rounded-2xl p-8 text-center relative overflow-hidden shadow-sm border border-blue-100"
-        style="padding-top: 100px; padding-bottom: 100px"
+        class="w-full max-w-6xl mx-auto bg-gradient-to-r from-yellow-50 via-blue-50 to-indigo-100 rounded-2xl px-6 py-14 sm:py-20 md:py-24 text-center relative overflow-hidden shadow-sm border border-blue-100"
         id="download"
       >
         <div
@@ -53,31 +62,34 @@
           Kamu bisa akses fitur gratis dengan mengunduh aplikasi resmi kami
           melalui link di bawah ini.
         </p>
-        <div class="flex justify-center items-center gap-4">
+        <div class="flex flex-wrap justify-center items-center gap-3 sm:gap-4">
           <!-- Tombol Google Play & App Store -->
           <a href="#"
             ><img
               src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
               alt="Google Play"
-              class="h-10"
+              class="h-9 sm:h-10"
           /></a>
           <a href="#"
             ><img
               src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
               alt="App Store"
-              class="h-10"
+              class="h-9 sm:h-10"
           /></a>
         </div>
       </section>
     </main>
+
     <footer
-      class="bg-blue-100/70 border-t border-blue-200 mt-16 py-10 px-8 text-xs text-gray-700"
+      class="bg-blue-100/70 border-t border-blue-200 mt-auto py-10 px-6 sm:px-8 text-xs text-gray-700"
     >
       <div
         class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-end gap-6"
       >
         <div class="space-y-2 font-medium">
-          <p><a href="#" class="hover:underline">Tentang Kami</a></p>
+          <p>
+            <a href="/about-us.html" class="hover:underline">Tentang Kami</a>
+          </p>
           <p><a href="#" class="hover:underline">Kebijakan Privasi</a></p>
           <p><a href="#" class="hover:underline">Ketentuan Pengguna</a></p>
           <p><a href="#" class="hover:underline">Cookie Preferences</a></p>

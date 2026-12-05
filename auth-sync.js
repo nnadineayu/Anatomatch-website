@@ -1,4 +1,5 @@
-const API_AUTH_URL = "http://localhost/anatomatch/api/auth.php";
+const API_AUTH_URL =
+  "https://steel-directories-hobby-parking.trycloudflare.com";
 
 (function initAnatomatchAuth() {
   const style = document.createElement("style");

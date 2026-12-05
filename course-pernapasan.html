@@ -1,51 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./src/output.css" />
     <link rel="stylesheet" href="/src/input.css" />
-    <title>Anatomatch</title>
+    <title>Sistem Pernapasan - Anatomatch</title>
   </head>
-  <body class="bg-white text-gray-800">
+  <body class="bg-white text-gray-800 overflow-x-hidden">
     <!-- NAVBAR -->
     <header
-      class="bg-blue-100/60 backdrop-blur-sm sticky top-0 z-50 px-8 py-4 flex justify-between items-center border-b border-blue-200"
+      class="bg-blue-100/80 backdrop-blur-md sticky top-0 z-50 px-4 sm:px-8 py-3.5 sm:py-4 flex justify-between items-center border-b border-blue-200"
+      style="position: sticky; top: 0; z-index: 999; background-color: #e0f2fe"
     >
-      <div class="text-2xl font-black text-indigo-900 tracking-wide dunkin">
-        Anatomatch
-      </div>
-      <nav
-        class="flex items-center space-x-6 text-sm font-medium text-gray-700"
+      <a
+        href="/index.html"
+        class="text-xl sm:text-2xl font-black text-indigo-900 tracking-wide dunkin shrink-0"
       >
-        <a href="/index.html" class="hover:text-indigo-600 transition"
+        Anatomatch
+      </a>
+      <nav
+        class="flex items-center space-x-3 sm:space-x-6 text-xs sm:text-sm font-medium text-gray-700"
+      >
+        <a
+          href="/index.html"
+          class="hover:text-indigo-600 transition whitespace-nowrap"
           >Beranda</a
         >
-        <a href="/about-us.html" class="hover:text-indigo-600 transition"
+        <a
+          href="/about-us.html"
+          class="hover:text-indigo-600 transition whitespace-nowrap"
           >Tentang Kami</a
         >
       </nav>
     </header>
 
-    <main class="w-full bg-white py-10" style="background-color: #ffffff">
-      <div class="mx-auto px-6" style="max-width: 760px">
+    <main class="w-full bg-white py-8 sm:py-10">
+      <div class="mx-auto px-5 sm:px-6 max-w-3xl">
         <!-- Tombol Back -->
-        <div style="margin-bottom: 16px">
+        <div class="mb-4">
           <a
             href="/course.html"
-            style="
-              display: inline-flex;
-              align-items: center;
-              gap: 6px;
-              font-size: 12px;
-              font-weight: 600;
-              color: #312e81;
-              text-decoration: none;
-            "
+            class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-900 hover:text-indigo-700 transition"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              style="width: 16px; height: 16px; flex-shrink: 0"
+              class="w-4 h-4 shrink-0"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -57,23 +57,28 @@
                 d="M15 19l-7-7 7-7"
               />
             </svg>
-            <span>Kembali</span>
+            <span>Kembali ke Daftar Materi</span>
           </a>
         </div>
+
         <!-- Judul Halaman -->
         <h1
-          class="text-xl md:text-2xl font-bold text-center text-indigo-900 mb-8"
+          class="text-xl md:text-2xl font-bold text-center text-indigo-900 mb-6 sm:mb-8"
         >
           Sistem Pernapasan
         </h1>
 
         <!-- SECTION 1: VIDEO PLAYER MATERI -->
-        <div class="mb-10" style="margin-bottom: 30px; margin-top: 30px">
+        <div class="my-6 sm:my-8">
           <div
-            class="w-full rounded-2xl overflow-hidden shadow-md bg-blue-100 relative"
-            style="border-radius: 20px; aspect-ratio: 16 / 9"
+            class="w-full rounded-[20px] overflow-hidden shadow-md bg-blue-100 relative aspect-video"
           >
-            <video class="w-full h-full object-cover block" controls poster="">
+            <video
+              class="w-full h-full object-cover block"
+              controls
+              playsinline
+              preload="metadata"
+            >
               <source
                 src="/assets/videos/materi_pernapasan.mp4"
                 type="video/mp4"
@@ -84,20 +89,14 @@
 
           <!-- Durasi Video -->
           <div
-            class="flex items-center gap-1.5 text-xs text-gray-600 mt-2 font-medium"
-            style="
-              display: flex;
-              align-items: center;
-              gap: 6px;
-              margin-top: 12px;
-            "
+            class="flex items-center gap-1.5 text-xs text-gray-600 mt-3 font-medium"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              style="width: 16px; height: 16px; min-width: 16px"
+              class="w-4 h-4 shrink-0 text-gray-600"
               fill="none"
               viewBox="0 0 24 24"
-              stroke="#4B5563"
+              stroke="currentColor"
               stroke-width="2"
             >
               <path
@@ -106,18 +105,16 @@
                 d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
               />
             </svg>
-            <span style="font-size: 12px; color: #4b5563">4 menit</span>
+            <span>4 menit</span>
           </div>
         </div>
 
         <!-- SECTION 2: DESKRIPSI MATERI -->
-        <div class="mb-10 space-y-3" style="margin-bottom: 30px">
+        <div class="mb-8 space-y-3">
           <h2 class="text-base md:text-lg font-bold text-indigo-900">
             Mengenal Sistem Pernapasan Manusia
           </h2>
-          <p
-            class="text-sm md:text-sm text-gray-700 leading-relaxed text-justify"
-          >
+          <p class="text-sm text-gray-700 leading-relaxed text-justify">
             Pernapasan adalah proses penting yang membantu tubuh mendapatkan
             oksigen untuk menghasilkan energi. Sistem pernapasan manusia terdiri
             dari beberapa organ, seperti hidung, tenggorokan, trakea, bronkus,
@@ -132,56 +129,27 @@
         </div>
 
         <!-- Garis Pemisah -->
-        <hr class="border-gray-300 my-10" />
+        <hr class="border-gray-300 my-8 sm:my-10" />
 
         <!-- SECTION 3: KEY TAKEAWAYS -->
-        <div class="mb-14" style="margin-top: 30px">
+        <div class="mb-12 mt-6 sm:mt-8">
           <h2
-            class="text-base md:text-lg font-bold text-center text-indigo-900 mb-8"
-            style="margin-bottom: 30px"
+            class="text-base md:text-lg font-bold text-center text-indigo-900 mb-6 sm:mb-8"
           >
             Key Takeaways
           </h2>
 
-          <!-- Grid 2 Kolom -->
-          <div
-            style="
-              display: grid;
-              grid-template-columns: repeat(2, minmax(0, 1fr));
-              gap: 18px;
-            "
-          >
+          <!-- Grid 1 Kolom HP, 2 Kolom Tablet/Desktop -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
             <!-- Kartu 1 -->
             <div
-              style="
-                position: relative;
-                background: #fef9e7;
-                border-radius: 16px;
-                padding: 18px 20px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                overflow: hidden;
-              "
+              class="relative rounded-2xl p-5 shadow-xs overflow-hidden"
+              style="background: #fef9e7"
             >
-              <h3
-                style="
-                  font-size: 13px;
-                  font-weight: 700;
-                  color: #111827;
-                  margin-bottom: 6px;
-                  position: relative;
-                  z-index: 10;
-                "
-              >
+              <h3 class="text-xs sm:text-sm font-bold text-gray-900 mb-1.5">
                 1) Fungsi Utama
               </h3>
-              <p
-                style="
-                  font-size: 11px;
-                  color: #4b5563;
-                  line-height: 1.6;
-                  margin: 0;
-                "
-              >
+              <p class="text-xs text-gray-600 leading-relaxed m-0">
                 Sistem pernapasan memasok oksigen dan mengeluarkan karbon
                 dioksida dari tubuh.
               </p>
@@ -189,35 +157,13 @@
 
             <!-- Kartu 2 -->
             <div
-              style="
-                position: relative;
-                background: #fef9e7;
-                border-radius: 16px;
-                padding: 18px 20px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                overflow: hidden;
-              "
+              class="relative rounded-2xl p-5 shadow-xs overflow-hidden"
+              style="background: #fef9e7"
             >
-              <h3
-                style="
-                  font-size: 13px;
-                  font-weight: 700;
-                  color: #111827;
-                  margin-bottom: 6px;
-                  position: relative;
-                  z-index: 10;
-                "
-              >
+              <h3 class="text-xs sm:text-sm font-bold text-gray-900 mb-1.5">
                 2) Jalur Pernapasan
               </h3>
-              <p
-                style="
-                  font-size: 11px;
-                  color: #4b5563;
-                  line-height: 1.6;
-                  margin: 0;
-                "
-              >
+              <p class="text-xs text-gray-600 leading-relaxed m-0">
                 Udara melewati hidung atau mulut, faring, laring, trakea,
                 bronkus, hingga mencapai paru-paru.
               </p>
@@ -225,35 +171,13 @@
 
             <!-- Kartu 3 -->
             <div
-              style="
-                position: relative;
-                background: #fef9e7;
-                border-radius: 16px;
-                padding: 18px 20px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                overflow: hidden;
-              "
+              class="relative rounded-2xl p-5 shadow-xs overflow-hidden"
+              style="background: #fef9e7"
             >
-              <h3
-                style="
-                  font-size: 13px;
-                  font-weight: 700;
-                  color: #111827;
-                  margin-bottom: 6px;
-                  position: relative;
-                  z-index: 10;
-                "
-              >
+              <h3 class="text-xs sm:text-sm font-bold text-gray-900 mb-1.5">
                 3) Peran Paru-paru
               </h3>
-              <p
-                style="
-                  font-size: 11px;
-                  color: #4b5563;
-                  line-height: 1.6;
-                  margin: 0;
-                "
-              >
+              <p class="text-xs text-gray-600 leading-relaxed m-0">
                 Paru-paru merupakan organ utama tempat terjadinya pertukaran gas
                 antara udara dan darah.
               </p>
@@ -261,35 +185,13 @@
 
             <!-- Kartu 4 -->
             <div
-              style="
-                position: relative;
-                background: #fef9e7;
-                border-radius: 16px;
-                padding: 18px 20px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                overflow: hidden;
-              "
+              class="relative rounded-2xl p-5 shadow-xs overflow-hidden"
+              style="background: #fef9e7"
             >
-              <h3
-                style="
-                  font-size: 13px;
-                  font-weight: 700;
-                  color: #111827;
-                  margin-bottom: 6px;
-                  position: relative;
-                  z-index: 10;
-                "
-              >
+              <h3 class="text-xs sm:text-sm font-bold text-gray-900 mb-1.5">
                 4) Pertukaran Gas
               </h3>
-              <p
-                style="
-                  font-size: 11px;
-                  color: #4b5563;
-                  line-height: 1.6;
-                  margin: 0;
-                "
-              >
+              <p class="text-xs text-gray-600 leading-relaxed m-0">
                 Alveolus menjadi tempat oksigen masuk ke dalam darah dan karbon
                 dioksida dikeluarkan dari darah.
               </p>
@@ -297,35 +199,13 @@
 
             <!-- Kartu 5 -->
             <div
-              style="
-                position: relative;
-                background: #fef9e7;
-                border-radius: 16px;
-                padding: 18px 20px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                overflow: hidden;
-              "
+              class="relative rounded-2xl p-5 shadow-xs overflow-hidden"
+              style="background: #fef9e7"
             >
-              <h3
-                style="
-                  font-size: 13px;
-                  font-weight: 700;
-                  color: #111827;
-                  margin-bottom: 6px;
-                  position: relative;
-                  z-index: 10;
-                "
-              >
+              <h3 class="text-xs sm:text-sm font-bold text-gray-900 mb-1.5">
                 5) Mekanisme Pernapasan
               </h3>
-              <p
-                style="
-                  font-size: 11px;
-                  color: #4b5563;
-                  line-height: 1.6;
-                  margin: 0;
-                "
-              >
+              <p class="text-xs text-gray-600 leading-relaxed m-0">
                 Diafragma dan otot pernapasan membantu mengatur masuk dan
                 keluarnya udara dari paru-paru.
               </p>
@@ -333,35 +213,13 @@
 
             <!-- Kartu 6 -->
             <div
-              style="
-                position: relative;
-                background: #fef9e7;
-                border-radius: 16px;
-                padding: 18px 20px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                overflow: hidden;
-              "
+              class="relative rounded-2xl p-5 shadow-xs overflow-hidden"
+              style="background: #fef9e7"
             >
-              <h3
-                style="
-                  font-size: 13px;
-                  font-weight: 700;
-                  color: #111827;
-                  margin-bottom: 6px;
-                  position: relative;
-                  z-index: 10;
-                "
-              >
+              <h3 class="text-xs sm:text-sm font-bold text-gray-900 mb-1.5">
                 6) Manfaat Pada Tubuh
               </h3>
-              <p
-                style="
-                  font-size: 11px;
-                  color: #4b5563;
-                  line-height: 1.6;
-                  margin: 0;
-                "
-              >
+              <p class="text-xs text-gray-600 leading-relaxed m-0">
                 Oksigen yang diperoleh dari pernapasan digunakan sel untuk
                 menghasilkan energi bagi tubuh.
               </p>
@@ -370,12 +228,10 @@
         </div>
 
         <!-- SECTION 4: VIDEO MASKOT -->
-        <div
-          class="flex justify-center"
-          style="display: flex; justify-content: center; margin-bottom: 5px"
-        >
+        <div class="flex justify-center mb-2">
           <video
-            style="width: 200px; height: auto; object-fit: contain"
+            class="w-40 sm:w-48 h-auto object-contain bg-transparent"
+            poster="/assets/tommy/thumbs_up_wink.png"
             autoplay
             muted
             loop
@@ -387,27 +243,18 @@
 
         <!-- SECTION 5: BANNER KERJA BAGUS! -->
         <div
-          class="w-full text-center p-6 md:p-8 rounded-2xl shadow-sm"
-          style="
-            background-color: #e0ecfd;
-            border-radius: 20px;
-            padding-top: 50px;
-            padding-bottom: 50px;
-          "
+          class="w-full text-center px-6 py-10 sm:py-12 rounded-[20px] shadow-sm"
+          style="background-color: #e0ecfd"
         >
-          <h3
-            class="text-base md:text-lg font-bold text-gray-900 mb-2"
-            style="margin-bottom: 5px"
-          >
+          <h3 class="text-base md:text-lg font-bold text-gray-900 mb-1.5">
             Kerja Bagus!
           </h3>
-          <p class="text-xs text-gray-600 mb-5" style="margin-bottom: 12px">
+          <p class="text-xs text-gray-600 mb-5">
             Kamu telah menyelesaikan materi sistem pernapasan dengan baik.
           </p>
           <a
             href="/course.html"
-            class="inline-block bg-indigo-800 text-white text-xs font-medium px-8 py-2.5 rounded-lg hover:bg-indigo-900 transition shadow-sm"
-            style="padding-top: 3px; padding-bottom: 3px"
+            class="inline-block bg-indigo-800 text-white text-xs font-medium px-6 py-2.5 rounded-lg hover:bg-indigo-900 transition shadow-sm"
           >
             Lanjut ke Materi Berikutnya
           </a>
@@ -416,13 +263,15 @@
     </main>
 
     <footer
-      class="bg-blue-100/70 border-t border-blue-200 mt-16 py-10 px-8 text-xs text-gray-700"
+      class="bg-blue-100/70 border-t border-blue-200 mt-16 py-10 px-6 sm:px-8 text-xs text-gray-700"
     >
       <div
         class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-end gap-6"
       >
         <div class="space-y-2 font-medium">
-          <p><a href="#" class="hover:underline">Tentang Kami</a></p>
+          <p>
+            <a href="/about-us.html" class="hover:underline">Tentang Kami</a>
+          </p>
           <p><a href="#" class="hover:underline">Kebijakan Privasi</a></p>
           <p><a href="#" class="hover:underline">Ketentuan Pengguna</a></p>
           <p><a href="#" class="hover:underline">Cookie Preferences</a></p>

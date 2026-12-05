@@ -7,66 +7,76 @@
     <link rel="stylesheet" href="/src/input.css" />
     <title>Anatomatch</title>
   </head>
-  <body class="bg-white text-gray-800">
+  <body class="bg-white text-gray-800 overflow-x-hidden">
     <!-- NAVBAR -->
     <header
-      class="bg-blue-100/60 backdrop-blur-sm sticky top-0 z-50 px-8 py-4 flex justify-between items-center border-b border-blue-200"
+      class="bg-blue-100/80 backdrop-blur-md sticky top-0 z-50 px-4 sm:px-8 py-3.5 sm:py-4 flex justify-between items-center border-b border-blue-200"
       style="position: sticky; top: 0; z-index: 999; background-color: #e0f2fe"
     >
-      <div class="text-2xl font-black text-indigo-900 tracking-wide dunkin">
-        Anatomatch
-      </div>
-      <nav
-        class="flex items-center space-x-6 text-sm font-medium text-gray-700"
+      <a
+        href="/index.html"
+        class="text-xl sm:text-2xl font-black text-indigo-900 tracking-wide dunkin shrink-0"
       >
-        <a href="#" class="text-indigo-600 font-semibold">Beranda</a>
-        <a href="/about-us.html" class="hover:text-indigo-600 transition"
+        Anatomatch
+      </a>
+      <nav
+        class="flex items-center space-x-3 sm:space-x-6 text-xs sm:text-sm font-medium text-gray-700"
+      >
+        <a href="#" class="text-indigo-600 font-semibold whitespace-nowrap"
+          >Beranda</a
+        >
+        <a
+          href="/about-us.html"
+          class="hover:text-indigo-600 transition whitespace-nowrap"
           >Tentang Kami</a
         >
         <a
           href="/course.html"
-          class="bg-indigo-800 text-white px-5 py-1.5 rounded-full hover:bg-indigo-900 transition"
+          class="bg-indigo-800 text-white px-4 sm:px-5 py-1.5 rounded-full hover:bg-indigo-900 transition whitespace-nowrap"
           >Mulai</a
         >
       </nav>
     </header>
 
-    <main class="w-full space-y-12 my-8">
+    <main class="w-full space-y-12 my-6 sm:my-8">
       <!-- HERO SECTION -->
       <section
-        class="max-w-7xl mx-auto px-12 sm:px-16 md:px-24 py-8 md:py-12 flex flex-col md:flex-row items-center justify-center gap-8 lg:gap-12"
+        class="max-w-7xl mx-auto px-6 sm:px-16 md:px-24 py-6 md:py-12 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-12"
       >
         <!-- Pembungkus Video/Maskot -->
-        <div class="w-auto flex justify-start shrink-0">
+        <div class="w-auto flex justify-center md:justify-start shrink-0">
           <video
-            class="w-64 h-auto object-contain"
+            class="w-48 sm:w-56 md:w-64 h-auto object-contain bg-transparent rounded-2xl"
+            poster="/assets/tommy/thumbs_up_wink.png"
             autoplay
             muted
             loop
             playsinline
             preload="auto"
           >
-            <source src="assets/videos/happy_2.mp4" type="video/mp4" />
+            <source src="/assets/videos/happy_2.mp4" type="video/mp4" />
           </video>
         </div>
 
         <!-- Pembungkus Teks & Tombol -->
-        <div class="max-w-xl text-right justify-end">
-          <h1 class="text-2xl md:text-3xl font-bold text-indigo-900 mb-3">
+        <div class="max-w-xl text-center md:text-right justify-end">
+          <h1
+            class="text-2xl sm:text-3xl font-bold text-indigo-900 mb-3 leading-snug"
+          >
             Jelajahi Rahasia Anatomi Tubuh Manusia!
           </h1>
           <p
-            class="text-gray-500 text-sm leading-relaxed mb-6 max-w-md w-full ms-auto inline-block"
+            class="text-gray-500 text-sm leading-relaxed mb-6 max-w-md w-full mx-auto md:ms-auto md:me-0"
           >
             Belajar struktur dan fungsi organ tubuh tidak lagi rumit. Pahami
             mekanisme organ dalam dengan visualisasi menarik dan game interaktif
           </p>
-          <div class="flex justify-end gap-3">
+          <div class="flex flex-wrap justify-center md:justify-end gap-3">
             <button
               id="hero-login-btn"
               type="button"
               onclick="openAuthModal('login')"
-              class="bg-indigo-800 text-white px-6 py-2 w-40 rounded-lg font-medium text-sm hover:bg-indigo-900 transition cursor-pointer"
+              class="bg-indigo-800 text-white px-6 py-2.5 w-36 sm:w-40 rounded-lg font-medium text-sm hover:bg-indigo-900 transition cursor-pointer"
             >
               Masuk
             </button>
@@ -74,7 +84,7 @@
             <a href="/course.html" id="hero-start-btn">
               <button
                 type="button"
-                class="border border-indigo-800 text-indigo-800 px-6 py-2 w-40 rounded-lg font-medium text-sm hover:bg-indigo-50 transition cursor-pointer"
+                class="border border-indigo-800 text-indigo-800 px-6 py-2.5 w-36 sm:w-40 rounded-lg font-medium text-sm hover:bg-indigo-50 transition cursor-pointer"
               >
                 Mulai
               </button>
@@ -84,25 +94,25 @@
       </section>
 
       <!-- SECTION 2: ORGAN TUBUH -->
-      <section class="w-full bg-indigo-700 text-white my-16 relative">
+      <section class="w-full bg-indigo-700 text-white my-12 md:my-16 relative">
         <div
-          class="max-w-6xl mx-auto px-8 md:px-16 py-8 flex flex-col md:flex-row items-center justify-between gap-8 relative"
+          class="max-w-6xl mx-auto px-6 sm:px-8 md:px-16 py-10 md:py-8 flex flex-col md:flex-row items-center justify-between gap-8 relative"
         >
           <div
-            class="absolute -left-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full blur-sm"
+            class="absolute -left-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full blur-sm pointer-events-none"
           ></div>
           <div
-            class="absolute left-20 top-5 w-28 h-28 bg-white/10 rounded-full blur-sm"
+            class="absolute left-20 top-5 w-28 h-28 bg-white/10 rounded-full blur-sm pointer-events-none"
           ></div>
 
-          <div class="w-full md:w-1/2 z-10 space-y-4">
+          <div class="w-full md:w-1/2 z-10 space-y-4 text-center md:text-left">
             <h2
-              class="text-3xl md:text-4xl mb-3 font-bold leading-snug tracking-tight text-white"
+              class="text-2xl sm:text-3xl md:text-4xl mb-3 font-bold leading-snug tracking-tight text-white"
             >
               Yuk, kenali organ tubuh manusia!
             </h2>
             <p
-              class="text-indigo-100 text-sm md:text-base leading-relaxed max-w-md"
+              class="text-indigo-100 text-sm md:text-base leading-relaxed max-w-md mx-auto md:mx-0"
             >
               Cari tahu bagaimana organ-organ tubuh bekerja sama untuk membuat
               kita tetap hidup, sehat, dan aktif setiap hari!
@@ -110,90 +120,95 @@
           </div>
 
           <div
-            class="w-full md:w-1/2 z-10 flex justify-center md:justify-end relative"
+            class="w-full md:w-1/2 z-10 flex justify-center md:justify-end relative mt-2 md:mt-0"
           >
             <img
               src="/assets/images/anatomy.png"
               alt="Visualisasi Anatomi 3D"
-              class="w-2xs max-w-full h-auto object-contain rounded-2xl shadow-2xl -translate-y-8 md:-translate-y-12"
+              class="w-56 sm:w-64 md:w-2xs max-w-full h-auto object-contain rounded-2xl shadow-2xl translate-y-0 md:-translate-y-12"
             />
           </div>
         </div>
       </section>
 
       <!-- SECTION 3: DOWNLOAD APP -->
-      <section
-        class="max-w-6xl mx-auto bg-gradient-to-r from-yellow-50 via-blue-50 to-indigo-100 rounded-2xl p-8 text-center relative overflow-hidden shadow-sm border border-blue-100"
-        style="padding-top: 70px; padding-bottom: 70px"
-        id="download"
-      >
+      <section class="px-4 sm:px-6">
         <div
-          class="inline-block border border-indigo-300 text-indigo-800 text-xs px-4 py-1 rounded-sm mb-4 bg-white/50"
+          class="max-w-6xl mx-auto bg-gradient-to-r from-yellow-50 via-blue-50 to-indigo-100 rounded-2xl px-6 py-12 md:py-16 text-center relative overflow-hidden shadow-sm border border-blue-100"
+          id="download"
         >
-          Unduh Sekarang
-        </div>
-        <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">
-          Siap Menjelajahi Tubuh Manusia?
-        </h2>
-        <p
-          class="text-gray-600 text-xs md:text-sm leading-relaxed max-w-lg mx-auto mb-6"
-        >
-          Mulai perjalanan belajar anatomi yang menyenangkan bersama anatomatch!
-          Kamu bisa akses fitur gratis dengan mengunduh aplikasi resmi kami
-          melalui link di bawah ini.
-        </p>
-        <div class="flex justify-center items-center gap-4">
-          <a href="#"
-            ><img
-              src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
-              alt="Google Play"
-              class="h-10"
-          /></a>
-          <a href="#"
-            ><img
-              src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
-              alt="App Store"
-              class="h-10"
-          /></a>
+          <div
+            class="inline-block border border-indigo-300 text-indigo-800 text-xs px-4 py-1 rounded-sm mb-4 bg-white/50"
+          >
+            Unduh Sekarang
+          </div>
+          <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">
+            Siap Menjelajahi Tubuh Manusia?
+          </h2>
+          <p
+            class="text-gray-600 text-xs md:text-sm leading-relaxed max-w-lg mx-auto mb-6"
+          >
+            Mulai perjalanan belajar anatomi yang menyenangkan bersama
+            anatomatch! Kamu bisa akses fitur gratis dengan mengunduh aplikasi
+            resmi kami melalui link di bawah ini.
+          </p>
+          <div
+            class="flex flex-wrap justify-center items-center gap-3 sm:gap-4"
+          >
+            <a href="/download.html"
+              ><img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                alt="Google Play"
+                class="h-9 sm:h-10"
+            /></a>
+            <a href="/download.html"
+              ><img
+                src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                alt="App Store"
+                class="h-9 sm:h-10"
+            /></a>
+          </div>
         </div>
       </section>
 
       <!-- SECTION 4: BANNER MULAI -->
-      <section class="w-full bg-amber-50 py-12 relative overflow-hidden my-12">
+      <section
+        class="w-full bg-amber-50 py-10 md:py-12 relative overflow-hidden my-12"
+      >
         <div
-          class="absolute -left-10 top-0 w-32 h-32 bg-indigo-300/30 rounded-full"
+          class="absolute -left-10 top-0 w-32 h-32 bg-indigo-300/30 rounded-full pointer-events-none"
         ></div>
         <div
-          class="absolute left-16 top-12 w-24 h-24 bg-indigo-400/30 rounded-full"
+          class="absolute left-16 top-12 w-24 h-24 bg-indigo-400/30 rounded-full pointer-events-none"
         ></div>
         <div
-          class="absolute left-8 bottom-4 w-28 h-28 bg-indigo-400/30 rounded-full"
+          class="absolute left-8 bottom-4 w-28 h-28 bg-indigo-400/30 rounded-full pointer-events-none"
         ></div>
 
         <div
-          class="max-w-5xl mx-auto px-8 flex flex-col md:flex-row items-center justify-center relative z-10"
+          class="max-w-5xl mx-auto px-6 sm:px-8 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 relative z-10"
         >
           <div class="flex flex-col items-center md:items-start space-y-3">
             <a href="/course.html">
               <button
-                class="bg-black text-white px-6 py-1.5 rounded-md text-xs font-medium shadow-sm hover:bg-gray-800 transition mb-4 cursor-pointer"
+                class="bg-black text-white px-6 py-1.5 rounded-md text-xs font-medium shadow-sm hover:bg-gray-800 transition mb-2 md:mb-4 cursor-pointer"
               >
                 Mulai
               </button>
             </a>
 
             <h2
-              class="text-4xl md:text-5xl font-black text-indigo-900 tracking-tight dunkin"
+              class="text-3xl sm:text-4xl md:text-5xl font-black text-indigo-900 tracking-tight dunkin"
             >
               Anatomatch
             </h2>
           </div>
 
-          <div class="mt-6 md:mt-0 flex justify-center">
+          <div class="mt-2 md:mt-0 flex justify-center">
             <img
               src="/assets/tommy/thumbs_up_wink.png"
               alt="Mascot Anatomatch Wink"
-              class="w-64 h-auto object-contain"
+              class="w-48 sm:w-56 md:w-64 h-auto object-contain"
             />
           </div>
         </div>
@@ -202,7 +217,7 @@
 
     <!-- FOOTER -->
     <footer
-      class="bg-blue-100/70 border-t border-blue-200 mt-16 py-10 px-8 text-xs text-gray-700"
+      class="bg-blue-100/70 border-t border-blue-200 mt-16 py-10 px-6 sm:px-8 text-xs text-gray-700"
     >
       <div
         class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-end gap-6"
