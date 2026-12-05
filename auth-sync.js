@@ -1,5 +1,5 @@
 const API_AUTH_URL =
-  "https://steel-directories-hobby-parking.trycloudflare.com/auth.php";
+  "https://patches-finally-projects-uncertainty.trycloudflare.com/api/auth.php";
 
 (function initAnatomatchAuth() {
   const style = document.createElement("style");
