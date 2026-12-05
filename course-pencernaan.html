@@ -10,29 +10,46 @@
   <body class="bg-white text-gray-800 overflow-x-hidden">
     <!-- NAVBAR -->
     <header
-      class="bg-blue-100/80 backdrop-blur-md sticky top-0 z-50 px-4 sm:px-8 py-3.5 sm:py-4 flex justify-between items-center border-b border-blue-200"
+      class="sticky top-0 z-50 border-b border-blue-200 backdrop-blur-md"
       style="position: sticky; top: 0; z-index: 999; background-color: #e0f2fe"
     >
-      <a
-        href="/index.html"
-        class="text-xl sm:text-2xl font-black text-indigo-900 tracking-wide dunkin shrink-0"
-      >
-        Anatomatch
-      </a>
-      <nav
-        class="flex items-center space-x-3 sm:space-x-6 text-xs sm:text-sm font-medium text-gray-700"
+      <div
+        class="max-w-7xl mx-auto px-5 sm:px-8 py-3.5 sm:py-4 flex justify-between items-center gap-4"
       >
         <a
           href="/index.html"
-          class="hover:text-indigo-600 transition whitespace-nowrap"
-          >Beranda</a
+          class="text-xl sm:text-2xl font-black text-indigo-900 tracking-wide dunkin shrink-0"
         >
-        <a
-          href="/about-us.html"
-          class="hover:text-indigo-600 transition whitespace-nowrap"
-          >Tentang Kami</a
+          Anatomatch
+        </a>
+
+        <nav
+          class="flex items-center space-x-6 text-xs sm:text-sm font-medium text-gray-700"
         >
-      </nav>
+          <a
+            href="/index.html"
+            class="hidden md:inline hover:text-indigo-600 transition"
+            >Beranda</a
+          >
+          <a
+            href="/about-us.html"
+            class="hidden md:inline hover:text-indigo-600 transition"
+            >Tentang Kami</a
+          >
+          <a
+            href="/course.html"
+            class="hidden md:inline hover:text-indigo-600 transition"
+            >Materi Belajar</a
+          >
+          <button
+            type="button"
+            onclick="openAuthModal('login')"
+            class="bg-indigo-800 text-white px-4 sm:px-5 py-1.5 rounded-full hover:bg-indigo-900 transition cursor-pointer"
+          >
+            Masuk
+          </button>
+        </nav>
+      </div>
     </header>
 
     <main class="w-full bg-white py-8 sm:py-10">
@@ -274,13 +291,28 @@
       <div
         class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-end gap-6"
       >
-        <div class="space-y-2 font-medium">
+        <div class="space-y-2.5 font-medium">
           <p>
-            <a href="/about-us.html" class="hover:underline">Tentang Kami</a>
+            <a
+              href="/about-us.html"
+              class="hover:text-indigo-700 hover:underline transition"
+              >Tentang Kami</a
+            >
           </p>
-          <p><a href="#" class="hover:underline">Kebijakan Privasi</a></p>
-          <p><a href="#" class="hover:underline">Ketentuan Pengguna</a></p>
-          <p><a href="#" class="hover:underline">Cookie Preferences</a></p>
+          <p>
+            <a
+              href="/course.html"
+              class="hover:text-indigo-700 hover:underline transition"
+              >Materi Belajar</a
+            >
+          </p>
+          <p>
+            <a
+              href="/download.html"
+              class="hover:text-indigo-700 hover:underline transition"
+              >Unduh Aplikasi</a
+            >
+          </p>
         </div>
       </div>
 
