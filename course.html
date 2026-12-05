@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="/src/input.css" />
     <title>Anatomatch</title>
   </head>
+  
   <body class="bg-white text-gray-800">
     <!-- NAVBAR -->
     <header
@@ -45,7 +46,7 @@
           justify-content: center;
         "
       >
-        <!-- 1. Sistem Pernapasan (OPEN - #F9AEBA) -->
+        <!-- 1. Sistem Pernapasan (SELALU OPEN - #F9AEBA) -->
         <a href="/course-pernapasan.html" class="group block space-y-2">
           <div
             class="shadow-sm hover:scale-[1.02] transition"
@@ -75,17 +76,23 @@
           </div>
         </a>
 
-        <!-- 2. Sistem Pencernaan (OPEN - #F9AEAF) -->
-        <a href="/course-pencernaan.html" class="group block space-y-2">
+        <!-- 2. Sistem Pencernaan (LOCKED sebelum login, OPEN setelah login - #F9AEAF) -->
+        <a
+          href="/course-pencernaan.html"
+          onclick="handleCourseCardClick(event, 'login_unlock', '/course-pencernaan.html')"
+          class="group block space-y-2"
+        >
           <div
             class="shadow-sm hover:scale-[1.02] transition"
             style="
+              position: relative;
               height: 180px;
               background-color: #f9aeaf;
               border-radius: 20px;
               display: flex;
               justify-content: center;
               align-items: center;
+              overflow: hidden;
             "
           >
             <img
@@ -93,6 +100,45 @@
               alt="Sistem Pencernaan"
               class="w-24 h-24 object-contain"
             />
+            <!-- Overlay Lock (Otomatis hilang saat sudah login) -->
+            <div
+              id="lock-pencernaan"
+              style="
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: rgba(0, 0, 0, 0.35);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <div
+                style="
+                  background-color: rgba(255, 255, 255, 0.9);
+                  padding: 10px;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+                "
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="22"
+                  height="22"
+                  fill="#4B5563"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"
+                  />
+                </svg>
+              </div>
+            </div>
           </div>
           <div>
             <h3 class="font-bold text-indigo-900 text-xs md:text-sm">
@@ -106,7 +152,11 @@
         </a>
 
         <!-- 3. Sistem Rangka (LOCKED - #F9DEAE) -->
-        <a href="/download.html" class="group block space-y-2">
+        <a
+          href="/download.html"
+          onclick="handleCourseCardClick(event, 'app_only', '/download.html')"
+          class="group block space-y-2"
+        >
           <div class="space-y-2">
             <div
               class="shadow-sm"
@@ -126,7 +176,6 @@
                 alt="Sistem Rangka"
                 class="w-24 h-24 object-contain"
               />
-              <!-- Overlay Lock Pas Di Atas Kotak -->
               <div
                 style="
                   position: absolute;
@@ -178,7 +227,11 @@
         </a>
 
         <!-- 4. Sistem Pendengaran (LOCKED - #F9C5AE) -->
-        <a href="/download.html" class="group block space-y-2">
+        <a
+          href="/download.html"
+          onclick="handleCourseCardClick(event, 'app_only', '/download.html')"
+          class="group block space-y-2"
+        >
           <div class="space-y-2">
             <div
               class="shadow-sm"
@@ -198,7 +251,6 @@
                 alt="Sistem Pendengaran"
                 class="w-24 h-24 object-contain"
               />
-              <!-- Overlay Lock -->
               <div
                 style="
                   position: absolute;
@@ -250,7 +302,11 @@
         </a>
 
         <!-- 5. Sistem Indera (LOCKED - #B0AEF9) -->
-        <a href="/download.html" class="group block space-y-2">
+        <a
+          href="/download.html"
+          onclick="handleCourseCardClick(event, 'app_only', '/download.html')"
+          class="group block space-y-2"
+        >
           <div class="space-y-2">
             <div
               class="shadow-sm"
@@ -270,7 +326,6 @@
                 alt="Sistem Indera"
                 class="w-24 h-24 object-contain"
               />
-              <!-- Overlay Lock -->
               <div
                 style="
                   position: absolute;
@@ -322,7 +377,11 @@
         </a>
 
         <!-- 6. Sistem Endokrin (LOCKED - #F9AEF2) -->
-        <a href="/download.html" class="group block space-y-2">
+        <a
+          href="/download.html"
+          onclick="handleCourseCardClick(event, 'app_only', '/download.html')"
+          class="group block space-y-2"
+        >
           <div class="space-y-2">
             <div
               class="shadow-sm"
@@ -342,7 +401,6 @@
                 alt="Sistem Endokrin"
                 class="w-24 h-24 object-contain"
               />
-              <!-- Overlay Lock -->
               <div
                 style="
                   position: absolute;
@@ -393,6 +451,9 @@
           </div>
         </a>
       </div>
+            
+              
+            </div>
     </main>
 
     <!-- FOOTER -->
@@ -414,5 +475,6 @@
         © 2026 Anatomatch. All rights reserved.
       </div>
     </footer>
+    <script src="/auth-sync.js"></script>
   </body>
 </html>
