@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./src/output.css" />
-    <link rel="stylesheet" href="/src/input.css" />
     <title>Daftar Materi - Anatomatch</title>
   </head>
 
@@ -25,7 +24,6 @@
         >
           Anatomatch
         </a>
-
         <nav
           class="flex items-center space-x-6 text-xs sm:text-sm font-medium text-gray-700"
         >
@@ -44,18 +42,35 @@
             class="hidden md:inline hover:text-indigo-600 transition"
             >Materi Belajar</a
           >
-          <button
-            type="button"
-            onclick="openAuthModal('login')"
-            class="bg-indigo-800 text-white px-4 sm:px-5 py-1.5 rounded-full hover:bg-indigo-900 transition cursor-pointer"
-          >
-            Masuk
-          </button>
         </nav>
       </div>
     </header>
 
     <main class="mx-auto px-6 py-8 sm:py-10 flex-1 w-full max-w-3xl">
+      <!-- Tombol Back ke Beranda -->
+      <div class="mb-4">
+        <a
+          href="/index.html"
+          class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-900 hover:text-indigo-700 transition"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-4 h-4 shrink-0"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="2.5"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15 19l-7-7 7-7"
+            />
+          </svg>
+          <span>Kembali ke Beranda</span>
+        </a>
+      </div>
+
       <!-- Judul Utama (Center) -->
       <h1
         class="text-2xl md:text-3xl font-bold text-center text-indigo-900 mb-8 sm:mb-10"
