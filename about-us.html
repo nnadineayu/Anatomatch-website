@@ -23,23 +23,7 @@
         </a>
         <nav
           class="flex items-center space-x-6 text-xs sm:text-sm font-medium text-gray-700"
-        >
-          <a
-            href="/index.html"
-            class="hidden md:inline hover:text-indigo-600 transition"
-            >Beranda</a
-          >
-          <a
-            href="/about-us.html"
-            class="hidden md:inline hover:text-indigo-600 transition"
-            >Tentang Kami</a
-          >
-          <a
-            href="/course.html"
-            class="hidden md:inline hover:text-indigo-600 transition"
-            >Materi Belajar</a
-          >
-        </nav>
+        ></nav>
       </div>
     </header>
 
@@ -74,13 +58,13 @@
           <div class="w-40 sm:w-44 shrink-0 flex justify-center">
             <video
               class="w-36 sm:w-40 h-auto object-contain bg-transparent rounded-xl"
-              poster="/assets/tommy/thumbs_up_wink.png"
+              poster="/assets/tommy/happy.png"
               autoplay
               muted
               loop
               playsinline
             >
-              <source src="/assets/videos/happy_2.mp4" type="video/mp4" />
+              <source src="/assets/tommy/happy.png" type="image/png" />
             </video>
           </div>
         </div>
@@ -171,6 +155,14 @@
               class="dot w-2 h-2 rounded-full bg-gray-300 cursor-pointer transition-colors"
               onclick="setSlide(2)"
             ></span>
+            <span
+              class="dot w-2 h-2 rounded-full bg-gray-300 cursor-pointer transition-colors"
+              onclick="setSlide(3)"
+            ></span>
+            <span
+              class="dot w-2 h-2 rounded-full bg-gray-300 cursor-pointer transition-colors"
+              onclick="setSlide(4)"
+            ></span>
           </div>
 
           <!-- Info Nama & NIM -->
@@ -178,7 +170,7 @@
             <h3 id="teamName" class="text-sm font-bold text-indigo-900 mb-1">
               Nadine Dwi Ayu Lestari
             </h3>
-            <p id="teamNim" class="text-xs text-gray-400 m-0">2401832</p>
+            <p id="teamNim" class="text-xs text-gray-400 m-0">Web Developer</p>
           </div>
         </div>
       </div>
@@ -189,18 +181,28 @@
       const teamData = [
         {
           name: "Nadine Dwi Ayu Lestari",
-          nim: "2401832",
+          role: "Web Developer",
           img: "/assets/images/nadine.png",
         },
         {
           name: "Neva Windra Azzahra",
-          nim: "2406305",
+          role: "Content Developer",
           img: "/assets/images/neva.png",
         },
         {
           name: "Nifa Az-zahra Ramadhani",
-          nim: "2405872",
+          role: "UI/UX Designer",
           img: "/assets/images/nifa.png",
+        },
+        {
+          name: "Agus Juhana, S.Pd., M.T.",
+          role: "Dosen Pembimbing",
+          img: "/assets/images/PakAgus.png",
+        },
+        {
+          name: "Mochamad Irfan Hidayat, S.Pd.",
+          role: "Asisten Dosen",
+          img: "/assets/images/KangIrfan.png",
         },
       ];
 
@@ -209,7 +211,7 @@
       function updateSlide() {
         const imgEl = document.getElementById("teamImg");
         const nameEl = document.getElementById("teamName");
-        const nimEl = document.getElementById("teamNim");
+        const roleEl = document.getElementById("teamNim");
         const dots = document.querySelectorAll(".dot");
 
         imgEl.style.opacity = 0;
@@ -217,7 +219,7 @@
         setTimeout(() => {
           imgEl.src = teamData[currentIndex].img;
           nameEl.innerText = teamData[currentIndex].name;
-          nimEl.innerText = teamData[currentIndex].nim;
+          roleEl.innerText = teamData[currentIndex].role;
           imgEl.style.opacity = 1;
 
           dots.forEach((dot, index) => {
